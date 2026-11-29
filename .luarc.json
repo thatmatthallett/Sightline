@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+  "runtime.version": "Lua 5.1",
+  "diagnostics.globals": [
+    "SightlineDB",
+    "FocusThreatDB",
+    "SightlineOptions",
+    "SLASH_SIGHTLINE1",
+    "SLASH_SIGHTLINE2",
+    "Sightline_OnAddonCompartmentClick",
+    "Sightline_OnAddonCompartmentEnter",
+    "Sightline_OnAddonCompartmentLeave"
+  ],
+  "workspace.ignoreDir": ["tests", "Libs", ".github"]
+}

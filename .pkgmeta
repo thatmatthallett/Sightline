@@ -1,0 +1,19 @@
+# Tells BigWigs Packager how to build the release zip.
+package-as: Sightline
+
+# Development files that stay out of the zip players download
+ignore:
+  - tests
+  - setup
+  - curseforge
+  - CLAUDE.md
+  - README.md
+  - .luarc.json
+  - .vscode
+  - .github
+  - .gitattributes
+  - .gitignore
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown

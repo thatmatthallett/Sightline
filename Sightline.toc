@@ -1,0 +1,18 @@
+## Interface: 120107, 120105, 120100, 16001, 50504, 38002, 20506, 11509
+## Title: Sightline Threat Meters
+## Notes: Threat on your focus and your target. Hostile: that mob. Friendly: whatever they're fighting.
+## Author: CronikCRS
+## Version: 1.0.1
+## X-Curse-Project-ID: 1833668
+## SavedVariables: SightlineDB, FocusThreatDB
+## IconTexture: Interface\AddOns\Sightline\Media\Icon
+## AddonCompartmentFunc: Sightline_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: Sightline_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: Sightline_OnAddonCompartmentLeave
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Sightline.lua

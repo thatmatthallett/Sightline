@@ -1,0 +1,30 @@
+# Builds Sightline.zip and uploads it to CurseForge when you push a version tag.
+# Example:  git tag v1.0.2  then  git push origin v1.0.2
+# Needs one repository secret: CF_API_KEY (your CurseForge API token).
+# See README.md, "Automatic CurseForge releases".
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write  # lets the packager create a GitHub release too
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone project
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Package and release
+        uses: BigWigsMods/packager@v2
+        env:
+          # The packager's docs use both names; pass the same secret as both.
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          CF_API_TOKEN: ${{ secrets.CF_API_KEY }}
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}

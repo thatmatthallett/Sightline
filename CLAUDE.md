@@ -1,19 +1,20 @@
 # Sightline Threat Meters: notes for Claude
 
-World of Warcraft addon by CronikCRS (Matt). Published on CurseForge as
+World of Warcraft addon by CronikCRS. Published on CurseForge as
 "Sightline Threat Meters" (project 1833668). Built for healers, mainly on
 **WoW: Forever** (a Midnight-based client), and loads on every live WoW version.
 
-## Working with Matt
+## Working with CronikCRS
 
 - No em dashes, anywhere: code comments, docs, changelogs, chat.
+- Never use their real name. Refer to them as CronikCRS.
 - Prefer small, targeted edits over rewrites.
-- Matt is an experienced frontend/UI developer, newer to WoW addon Lua.
+- CronikCRS is an experienced frontend/UI developer, newer to WoW addon Lua.
   Explain WoW-specific behavior plainly.
-- He tests in game and sends Lua error text or screenshots. Treat his in-game
+- CronikCRS tests in game and sends Lua error text or screenshots. Treat their in-game
   results as ground truth over assumptions or mock results.
 - Keep `## Version:` and `CHANGELOG.md` in step. Only bump the version when
-  Matt asks.
+  CronikCRS asks.
 
 ## What it does
 
@@ -56,7 +57,7 @@ Confirmed with `/stm probe` in Forever dungeons (Blackfathom Deeps):
 
 Resulting behavior on hidden mobs: bars and % still show (secret passed to
 widgets), party lists sort by role (aggro unknown), % text stays white, no
-aggro marker. Matt accepted these as limitations. Don't re-propose marking the
+aggro marker. CronikCRS accepted these as limitations. Don't re-propose marking the
 aggro row by position.
 
 ## Rules this code follows (each was a real bug or near miss)
@@ -80,7 +81,7 @@ aggro row by position.
 rules found the hard way: FontString text needs a font; frames track parents;
 named frames become globals; `Create*` methods return objects. When the game
 surprises us, add the behavior to the mock and a test that fails on the old
-code. Run the tests before handing Matt any change.
+code. Run the tests before handing CronikCRS any change.
 
 ## Project history
 
